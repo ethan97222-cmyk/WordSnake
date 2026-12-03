@@ -1,0 +1,17 @@
+# Build outputs
+/build*/
+/bin/
+/obj/
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+CoreTests_extra.tmp
+# Local IDE state
+*.depend
+*.layout
+.vs/
+.idea/
